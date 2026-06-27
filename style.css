@@ -1,0 +1,28 @@
+.container {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    width: 960px;
+    margin: auto;
+    flex-wrap: wrap;
+    border: 2px solid black;
+}
+
+.btn {
+    text-align: center;
+}
+
+button {
+    border-radius: 20px;
+    margin: 50px;
+    font-size: 36px;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: bold;
+    background-color: rgb(240, 240, 117);
+    color: black;
+    padding: 16px;
+}
+
+.hover {
+    background-color: yellow;
+}
